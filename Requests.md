@@ -1,4 +1,4 @@
-Below is an exhaustive list of endpoints exposed by the `backend` API:
+Below is an exhaustive list of GraphQL queries supported by the `backend` API:
 
 ## LOGIN:
 ```
